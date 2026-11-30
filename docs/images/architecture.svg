@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58A6FF"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3FB950"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="450" rx="14" fill="#0D1117"/>
+  <rect x="1" y="1" width="958" height="448" rx="13" fill="none" stroke="#30363D" stroke-width="1.5"/>
+
+  <text x="480" y="34" text-anchor="middle" fill="#E6EDF3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700">PDF Forger — 15-Module Clean Architecture</text>
+  <text x="480" y="54" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">100% Offline • Android Storage Access Framework (SAF) • Jetpack Compose + Hilt + WorkManager</text>
+
+  <!-- Layer 1: App -->
+  <rect x="290" y="74" width="380" height="58" rx="10" fill="#161B22" stroke="#58A6FF" stroke-width="1.5"/>
+  <text x="480" y="97" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700">:app</text>
+  <text x="480" y="117" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">PdfForgeApp (@HiltAndroidApp) • MainActivity • Navigation Compose Host</text>
+
+  <!-- Arrows App -> Features -->
+  <line x1="480" y1="132" x2="480" y2="152" stroke="#58A6FF" stroke-width="1.5"/>
+  <line x1="120" y1="152" x2="840" y2="152" stroke="#58A6FF" stroke-width="1.5"/>
+  <line x1="120" y1="152" x2="120" y2="168" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="300" y1="152" x2="300" y2="168" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="152" x2="480" y2="168" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="660" y1="152" x2="660" y2="168" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="840" y1="152" x2="840" y2="168" stroke="#58A6FF" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2: Feature & Common -->
+  <rect x="35" y="172" width="170" height="60" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-width="1.3"/>
+  <text x="120" y="195" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:feature:home</text>
+  <text x="120" y="214" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">2-Col Tool Grid</text>
+
+  <rect x="215" y="172" width="170" height="60" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-width="1.3"/>
+  <text x="300" y="195" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:feature:pdf_creation</text>
+  <text x="300" y="214" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Image to PDF (Coil)</text>
+
+  <rect x="395" y="172" width="170" height="60" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-width="1.3"/>
+  <text x="480" y="195" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:feature:merge_split</text>
+  <text x="480" y="214" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Merge • Split • Rotate</text>
+
+  <rect x="575" y="172" width="170" height="60" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-width="1.3"/>
+  <text x="660" y="195" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:feature:compression</text>
+  <text x="660" y="214" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Strategy Checkboxes</text>
+
+  <rect x="755" y="172" width="170" height="60" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-width="1.3"/>
+  <text x="840" y="195" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:feature:conversion</text>
+  <text x="840" y="214" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">PDF ↔ DOCX / MD / ZIP</text>
+
+  <!-- Common bar -->
+  <rect x="35" y="246" width="890" height="34" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1.2"/>
+  <text x="480" y="267" text-anchor="middle" fill="#E6EDF3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">
+    <tspan fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, monospace" font-weight="700">:common:ui</tspan> (PdfForgeTheme, ProgressScreen, PdfRenderer Preview, DocumentResultScreen)   •   <tspan fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, monospace" font-weight="700">:common:utils</tspan>
+  </text>
+
+  <!-- Layer 3: Domain -->
+  <rect x="95" y="298" width="370" height="58" rx="9" fill="#161B22" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="280" y="320" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">:domain:core</text>
+  <text x="280" y="340" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">PdfTool Interfaces • 8 Validated Use Cases</text>
+
+  <rect x="495" y="298" width="370" height="58" rx="9" fill="#161B22" stroke="#3FB950" stroke-width="1.5"/>
+  <text x="680" y="320" text-anchor="middle" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">:domain:models</text>
+  <text x="680" y="340" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">PdfDocument • OperationResult • OperationPayload • ErrorCode</text>
+
+  <!-- Arrows Data/Engine -> Domain -->
+  <line x1="180" y1="374" x2="180" y2="360" stroke="#3FB950" stroke-width="1.5" marker-end="url(#arrowGreen)"/>
+  <line x1="480" y1="374" x2="480" y2="360" stroke="#3FB950" stroke-width="1.5" marker-end="url(#arrowGreen)"/>
+  <line x1="780" y1="374" x2="780" y2="360" stroke="#3FB950" stroke-width="1.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Layer 4: Data & Engines -->
+  <rect x="35" y="376" width="290" height="58" rx="9" fill="#161B22" stroke="#F0883E" stroke-width="1.4"/>
+  <text x="180" y="397" text-anchor="middle" fill="#F0883E" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:data:impl • :data:storage • :data:worker</text>
+  <text x="180" y="417" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">SafFileAdapter • TempFileManager • PdfWorker</text>
+
+  <rect x="340" y="376" width="280" height="58" rx="9" fill="#161B22" stroke="#F0883E" stroke-width="1.4"/>
+  <text x="480" y="397" text-anchor="middle" fill="#F0883E" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:engine:mupdf</text>
+  <text x="480" y="417" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">MuPDF fitz 1.27.1 + Apache POI (PDF Ops &amp; Export)</text>
+
+  <rect x="635" y="376" width="290" height="58" rx="9" fill="#161B22" stroke="#F0883E" stroke-width="1.4"/>
+  <text x="780" y="397" text-anchor="middle" fill="#F0883E" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">:engine:converter</text>
+  <text x="780" y="417" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">DocxToPdfTool (Apache POI + WebView + PdfDoc)</text>
+</svg>
