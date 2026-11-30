@@ -117,7 +117,7 @@ cd PDF_Forger
 | :--- | :--- | :--- |
 | **[ci.yml](.github/workflows/ci.yml)** | Push / PR to `main` or `master` | Android lint, unit tests, and debug APK build artifact |
 | **[release.yml](.github/workflows/release.yml)** | Tag push (`v*`) | Builds release AAB & APK and publishes a GitHub Release |
-| **[pages.yml](.github/workflows/pages.yml)** | Push to `main` or `master` | Optional GitHub Actions site workflow (see [.github/README.md](.github/README.md)) |
+| **[pages.yml](.github/workflows/pages.yml)** | Push to `main` or `master` | Optional GitHub Actions site workflow (see [.github/WORKFLOWS.md](.github/WORKFLOWS.md)) |
 
 ---
 
